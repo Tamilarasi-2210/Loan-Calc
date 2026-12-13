@@ -1,0 +1,41 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.light {
+  --bg: #f5f8ff;
+  --card: #ffffff;
+  --text: #14213d;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+}
+
+.dark {
+  --bg: #0b1224;
+  --card: #17233b;
+  --text: #f8fafc;
+  --text-muted: #a8b5ca;
+  --border: #293953;
+  --accent: #38bdf8;
+}
+
+.main-content {
+  max-width: 1280px;
+  margin: auto;
+  padding: 60px 30px;
+}
